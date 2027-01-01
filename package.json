@@ -47,7 +47,7 @@
     "svg-path-parse": "^1.1.3",
     "svg-sprite": "^2.0.4",
     "typescript": "^7.0.2",
-    "xmlbuilder2": "^4.0.3"
+    "xmlbuilder2": "^5.1.5"
   },
   "publishConfig": {
     "access": "public"
